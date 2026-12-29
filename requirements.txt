@@ -1,0 +1,3 @@
+# Only needed for the web UI / REST API (app.py).
+# Core logic, CLI, tests and evals use the Python standard library only.
+Flask>=3.0
