@@ -1,0 +1,44 @@
+{
+  "mode": "mock",
+  "tool": {
+    "crop": "tomato",
+    "language": "English",
+    "inputs": {
+      "crop": "tomato",
+      "maturity_percent": 92.0,
+      "soil_moisture_percent": 55.0,
+      "expected_rain_mm_next_3_days": 35.0,
+      "language": "English"
+    },
+    "readiness_category": "ready",
+    "maturity_percent": 92.0,
+    "days_until_ready": 0,
+    "harvest_window_days": {
+      "start": 0,
+      "end": 3
+    },
+    "harvest_window_label": "today to day 3",
+    "risk_flags": [
+      "high_rain_expected",
+      "harvest_before_heavy_rain"
+    ],
+    "suggested_actions": [
+      "Plan harvest inside the recommended window.",
+      "Watch the 3-day rain forecast and protect harvested produce from rain."
+    ],
+    "rule_note": "Sample deterministic rules for learning; not agronomic advice."
+  },
+  "advice": {
+    "summary": "Your tomato crop is ready for harvest at 92% maturity. Recommended harvest window: today to day 3. Risk flags: high_rain_expected, harvest_before_heavy_rain.",
+    "harvest_window": "today to day 3",
+    "actions": [
+      "Plan harvest inside the recommended window.",
+      "Watch the 3-day rain forecast and protect harvested produce from rain."
+    ],
+    "risks": [
+      "high_rain_expected",
+      "harvest_before_heavy_rain"
+    ],
+    "farmer_message": "Your tomato crop is ready for harvest. Maturity is 92%. Harvest window: today to day 3."
+  }
+}
